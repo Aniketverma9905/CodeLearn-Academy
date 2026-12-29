@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64">
+  <defs>
+    <linearGradient id="akvGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="akvGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <!-- Emblem Shield / Hexagon Badge -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#akvGrad)"/>
+  <rect x="7" y="7" width="50" height="50" rx="11" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"/>
+  <!-- Stylized AKV Monogram -->
+  <text x="32" y="39" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-weight="800" font-size="19" fill="#FFFFFF" letter-spacing="0.5">AKV</text>
+  <rect x="16" y="45" width="32" height="3" rx="1.5" fill="url(#akvGold)"/>
+  <!-- Name Typography -->
+  <text x="72" y="29" font-family="Inter, Segoe UI, sans-serif" font-weight="800" font-size="14" fill="#1E293B" letter-spacing="0.6">ANIKET KUMAR VERMA</text>
+  <text x="72" y="47" font-family="Inter, Segoe UI, sans-serif" font-weight="600" font-size="10.5" fill="#6366F1" letter-spacing="1.2">FOUNDER • CODELEARN ACADEMY</text>
+</svg>

@@ -158,8 +158,11 @@ window.CodeLearnApp = (function () {
     header.className = 'navbar no-print';
     header.innerHTML = `
       <a href="index.html" class="nav-brand">
-        <div class="nav-brand-logo">&lt;/&gt;</div>
-        <div><span class="brand-gradient">CodeLearn</span> Academy</div>
+        <div class="nav-brand-logo" title="ANIKET KUMAR VERMA">AKV</div>
+        <div style="display:flex;flex-direction:column;line-height:1.15;">
+          <div><span class="brand-gradient">CodeLearn</span> Academy</div>
+          <span style="font-size:0.65rem;font-weight:700;color:var(--text-muted);letter-spacing:0.6px;">BY ANIKET KUMAR VERMA</span>
+        </div>
       </a>
       <ul class="nav-links" id="navLinksMenu">
         ${links.map(l => `<li><a href="${l.href}" class="${activePage === l.id ? 'active' : ''}">${l.label}</a></li>`).join('')}
@@ -197,8 +200,11 @@ window.CodeLearnApp = (function () {
     if (!footer) return;
     footer.className = 'site-footer no-print';
     footer.innerHTML = `
+      <div style="display:inline-flex;align-items:center;gap:10px;background:#ffffff;padding:6px 14px;border-radius:12px;border:1px solid var(--border-color);margin-bottom:10px;box-shadow:var(--shadow-sm);">
+        <img src="assets/logos/aniket-logo.svg" alt="ANIKET KUMAR VERMA Logo" style="height:40px;width:auto;">
+      </div>
       <div><strong>CodeLearn Academy</strong> — Learn, Practice, Revise and Master Programming.</div>
-      <div style="margin-top:6px;">Built for B.Tech Students • HTML5, CSS3, JavaScript, Python &amp; Java • 100% LocalStorage Demo</div>
+      <div style="margin-top:6px;">Created by <strong>ANIKET KUMAR VERMA</strong> • Built for B.Tech Students • HTML5, CSS3, JavaScript, Python &amp; Java</div>
     `;
   }
 
