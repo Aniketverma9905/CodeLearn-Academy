@@ -1,0 +1,155 @@
+/* Handwritten Short Notes Notebook Styling */
+.notebook-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.notebook-paper {
+  position: relative;
+  background-color: #fffef7;
+  background-image:
+    linear-gradient(90deg, transparent 58px, #fca5a5 58px, #fca5a5 60px, transparent 60px),
+    repeating-linear-gradient(#fffef7 0px, #fffef7 31px, #cbd5e1 32px);
+  color: #1e293b;
+  border-radius: 12px;
+  padding: 36px 36px 42px 80px;
+  box-shadow:
+    0 12px 32px rgba(15, 23, 42, 0.14),
+    4px 4px 0 #e2e8f0,
+    8px 8px 0 #cbd5e1;
+  border: 1px solid #e2e8f0;
+  font-family: 'Patrick Hand', 'Kalam', 'Comic Sans MS', cursive, sans-serif;
+  font-size: 1.15rem;
+  line-height: 32px;
+  min-height: 540px;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+[data-theme="dark"] .notebook-paper {
+  background-color: #171c28;
+  background-image:
+    linear-gradient(90deg, transparent 58px, rgba(248, 113, 113, 0.45) 58px, rgba(248, 113, 113, 0.45) 60px, transparent 60px),
+    repeating-linear-gradient(#171c28 0px, #171c28 31px, rgba(148, 163, 184, 0.16) 32px);
+  color: #e2e8f0;
+  border-color: #334155;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5);
+}
+
+.notebook-paper.page-turn {
+  animation: pageTurn 0.38s ease;
+}
+
+@keyframes pageTurn {
+  0% { opacity: 0.35; transform: perspective(900px) rotateY(-8deg) translateX(12px); }
+  100% { opacity: 1; transform: perspective(900px) rotateY(0deg) translateX(0); }
+}
+
+.notebook-page-num {
+  position: absolute;
+  top: 14px;
+  right: 22px;
+  font-family: 'Caveat', cursive;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.handwritten-title {
+  font-family: 'Caveat', 'Kalam', cursive;
+  font-size: 2.15rem;
+  font-weight: 700;
+  color: #1d4ed8;
+  border-bottom: 3px solid #ef4444;
+  display: inline-block;
+  margin-bottom: 14px;
+  line-height: 1.2;
+}
+
+[data-theme="dark"] .handwritten-title {
+  color: #60a5fa;
+}
+
+.ink-blue {
+  color: #1e40af;
+}
+
+[data-theme="dark"] .ink-blue {
+  color: #93c5fd;
+}
+
+.ink-highlight {
+  background: linear-gradient(120deg, rgba(253, 224, 71, 0.55) 0%, rgba(254, 240, 138, 0.65) 100%);
+  padding: 1px 6px;
+  border-radius: 4px;
+  color: #0f172a;
+}
+
+.syntax-box {
+  border: 2px dashed #2563eb;
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: rgba(37, 99, 235, 0.06);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 10px 0;
+  overflow-x: auto;
+}
+
+.sticky-note {
+  background: #fef08a;
+  color: #1e293b;
+  padding: 12px 16px;
+  border-radius: 4px 14px 4px 4px;
+  box-shadow: 3px 5px 12px rgba(0, 0, 0, 0.14);
+  transform: rotate(-0.6deg);
+  margin: 12px 0;
+  border-left: 5px solid #eab308;
+}
+
+.hand-diagram {
+  background: rgba(255, 255, 255, 0.65);
+  border: 2px solid #94a3b8;
+  border-radius: 12px;
+  padding: 12px;
+  margin: 12px 0;
+  overflow-x: auto;
+}
+
+[data-theme="dark"] .hand-diagram {
+  background: rgba(15, 23, 42, 0.5);
+}
+
+.exam-star {
+  color: #eab308;
+  font-size: 1.2rem;
+}
+
+/* One-Page Revision Grid */
+.revision-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .notebook-paper {
+    padding: 28px 18px 32px 32px;
+    background-image:
+      linear-gradient(90deg, transparent 22px, #fca5a5 22px, #fca5a5 24px, transparent 24px),
+      repeating-linear-gradient(#fffef7 0px, #fffef7 31px, #cbd5e1 32px);
+  }
+}
+
+@media print {
+  .navbar, .notebook-controls, .site-footer, .back-to-top, .no-print {
+    display: none !important;
+  }
+  .notebook-paper {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+  }
+}

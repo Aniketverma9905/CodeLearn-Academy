@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Code Lab | CodeLearn Academy</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="code-lab">
+  <div id="pageLoader" class="page-loader"><div class="loader-spinner"></div></div>
+  <header id="appNavbar"></header>
+
+  <main class="container fade-in-page">
+    <div class="section-header">
+      <div>
+        <span class="badge">Live Browser Sandbox</span>
+        <h1 class="section-title" style="margin-top:6px;">Interactive Code Lab</h1>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+        <select id="labLangSelect" class="form-input" style="width:auto;">
+          <option value="html">HTML5 (Live Preview)</option>
+          <option value="css">CSS3 (Live Preview)</option>
+          <option value="javascript">JavaScript (Live Console)</option>
+          <option value="python">Python (Reference)</option>
+          <option value="java">Java (Reference)</option>
+        </select>
+        <button id="labRunBtn" class="btn btn-sm btn-primary" type="button">▶ Run Code</button>
+        <button id="labResetBtn" class="btn btn-sm btn-secondary" type="button">↺ Reset</button>
+        <button id="labCopyBtn" class="btn btn-sm btn-secondary" type="button">Copy</button>
+      </div>
+    </div>
+
+    <div class="detail-grid">
+      <div class="glass-card" style="padding:0;overflow:hidden;">
+        <div class="code-block-header" style="background:var(--code-bg);">
+          <span>Code Editor</span>
+          <span style="font-size:0.78rem;">Edit &amp; Click Run</span>
+        </div>
+        <textarea id="labCodeEditor" spellcheck="false" style="width:100%;min-height:340px;padding:16px;border:none;outline:none;resize:vertical;background:var(--code-bg);color:var(--code-text);font-family:'JetBrains Mono',monospace;font-size:0.9rem;line-height:1.6;"></textarea>
+      </div>
+
+      <div class="glass-card" style="display:flex;flex-direction:column;gap:12px;">
+        <h3>Output &amp; Live Preview</h3>
+        <iframe id="labLivePreview" class="preview-frame" title="Live HTML/CSS Preview" style="min-height:220px;"></iframe>
+        <div id="labConsoleOutput" class="output-box" style="min-height:100px;"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="appFooter"></footer>
+
+  <script src="data/python.js"></script>
+  <script src="data/html.js"></script>
+  <script src="data/css.js"></script>
+  <script src="data/javascript.js"></script>
+  <script src="data/java.js"></script>
+  <script src="data/practice-data.js"></script>
+  <script src="data/quiz-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/code-lab.js"></script>
+</body>
+</html>

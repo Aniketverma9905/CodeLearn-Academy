@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | CodeLearn Academy</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="login">
+  <div id="pageLoader" class="page-loader">
+    <div class="loader-spinner"></div>
+    <div style="font-weight:600;color:var(--text-secondary);">Loading CodeLearn Academy...</div>
+  </div>
+
+  <main class="auth-page fade-in-page">
+    <div class="glass-card auth-card">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+        <div class="nav-brand-logo">&lt;/&gt;</div>
+        <div>
+          <h1 style="font-size:1.35rem;font-weight:800;">CodeLearn Academy</h1>
+          <div style="font-size:0.8rem;color:var(--text-muted);">Learn, Practice, Revise and Master Programming</div>
+        </div>
+      </div>
+
+      <div class="badge badge-purple" style="margin-bottom:18px;">
+        🔒 Local Demo Authentication (Stored in Browser LocalStorage)
+      </div>
+
+      <form id="authForm">
+        <div class="form-group">
+          <label for="studentName" class="form-label">Student Name</label>
+          <input type="text" id="studentName" class="form-input" placeholder="e.g. Aarav Sharma" required>
+        </div>
+
+        <div class="form-group">
+          <label for="studentPassword" class="form-label">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="studentPassword" class="form-input" placeholder="Min 4 characters" required>
+            <button type="button" id="togglePasswordBtn" class="password-toggle">Show</button>
+          </div>
+        </div>
+
+        <div id="authFeedback" style="display:none;margin-bottom:14px;"></div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button type="submit" id="loginBtn" class="btn btn-primary" style="flex:1;">Login</button>
+          <button type="button" id="registerBtn" class="btn btn-secondary" style="flex:1;">Create Account</button>
+        </div>
+      </form>
+
+      <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border-color);display:flex;justify-content:space-between;align-items:center;font-size:0.84rem;">
+        <a href="index.html" style="color:var(--accent-blue);font-weight:600;">Continue as Guest →</a>
+        <button type="button" onclick="CodeLearnApp.toggleTheme()" class="btn btn-sm btn-ghost">Toggle Theme</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

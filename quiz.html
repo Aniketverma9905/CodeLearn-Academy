@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCQ Quiz Challenge | CodeLearn Academy</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="quiz">
+  <div id="pageLoader" class="page-loader"><div class="loader-spinner"></div></div>
+  <header id="appNavbar"></header>
+
+  <main class="container fade-in-page">
+    <div class="section-header">
+      <div>
+        <span class="badge">20 MCQs per Language &amp; Topic</span>
+        <h1 class="section-title" style="margin-top:6px;">Quiz Challenge</h1>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <div id="quizLangTabs" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+        <select id="quizTopicSelect" class="form-input" style="max-width:280px;" aria-label="Select Topic"></select>
+      </div>
+    </div>
+
+    <div class="detail-grid" style="grid-template-columns:2fr 1fr;">
+      <section id="quizStage"></section>
+      <aside class="glass-card" style="height:fit-content;">
+        <h3 style="margin-bottom:12px;">Recent Quiz History</h3>
+        <div id="quizHistoryList" class="activity-list"></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer id="appFooter"></footer>
+
+  <script src="data/python.js"></script>
+  <script src="data/html.js"></script>
+  <script src="data/css.js"></script>
+  <script src="data/javascript.js"></script>
+  <script src="data/java.js"></script>
+  <script src="data/practice-data.js"></script>
+  <script src="data/quiz-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

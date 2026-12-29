@@ -1,0 +1,149 @@
+/* Concept Animation Player Styles */
+.animation-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(6px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  z-index: 1500;
+}
+
+.animation-modal-backdrop.open {
+  display: flex;
+}
+
+.animation-player-card {
+  width: 100%;
+  max-width: 960px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.anim-stage-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 16px;
+}
+
+.anim-canvas-box {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  overflow-x: auto;
+}
+
+.anim-visual-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+}
+
+.anim-node {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--bg-secondary);
+  border: 2px solid var(--accent-blue);
+  font-weight: 700;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+  min-width: 54px;
+  text-align: center;
+  transition: transform 0.35s ease, background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.anim-node.active {
+  background: var(--accent-gradient);
+  color: #fff;
+  transform: scale(1.08);
+}
+
+.anim-node.found {
+  background: var(--success);
+  border-color: var(--success);
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.anim-node.dim {
+  opacity: 0.4;
+}
+
+.anim-pointer-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent-purple);
+  margin-top: 4px;
+}
+
+.anim-code-line {
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.84rem;
+  white-space: pre;
+}
+
+.anim-code-line.highlighted {
+  background: rgba(37, 99, 235, 0.28);
+  border-left: 3px solid #60a5fa;
+  color: #fff;
+}
+
+.anim-vars-table {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.anim-var-pill {
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent-blue);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.anim-controls-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+  .anim-stage-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-node, .floating-logo-pill, .notebook-paper.page-turn, .fade-in-page {
+    animation: none !important;
+    transition: none !important;
+  }
+}

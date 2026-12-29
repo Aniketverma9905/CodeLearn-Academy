@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard | CodeLearn Academy</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="dashboard">
+  <div id="pageLoader" class="page-loader"><div class="loader-spinner"></div></div>
+  <header id="appNavbar"></header>
+
+  <main class="container fade-in-page">
+    <div class="section-header">
+      <div>
+        <span class="badge">Student Profile</span>
+        <h1 class="section-title" style="margin-top:6px;">Welcome back, <span id="dashStudentName">Student</span>!</h1>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="short-notes.html" class="btn btn-sm btn-secondary">📝 Handwritten Notes</a>
+        <a href="calendar.html" class="btn btn-sm btn-primary">📅 Study Calendar</a>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="glass-card stat-card">
+        <div class="stat-icon">✅</div>
+        <div><div id="statCompleted" class="stat-value">0</div><div class="stat-label">Completed Topics</div></div>
+      </div>
+      <div class="glass-card stat-card">
+        <div class="stat-icon">⏳</div>
+        <div><div id="statPending" class="stat-value">0</div><div class="stat-label">Pending Topics</div></div>
+      </div>
+      <div class="glass-card stat-card">
+        <div class="stat-icon">📝</div>
+        <div><div id="statRevised" class="stat-value">0</div><div class="stat-label">Revised Short Notes</div></div>
+      </div>
+      <div class="glass-card stat-card">
+        <div class="stat-icon">🔥</div>
+        <div><div id="statStreak" class="stat-value">1 Day(s)</div><div class="stat-label">Study Streak</div></div>
+      </div>
+    </div>
+
+    <div class="glass-card" style="margin-bottom:20px;">
+      <h3 style="margin-bottom:10px;">Completion Badges</h3>
+      <div id="dashBadges" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+    </div>
+
+    <div class="dashboard-grid">
+      <div class="glass-card">
+        <h3 style="margin-bottom:14px;">Course Progress</h3>
+        <div id="dashCourseProgress"></div>
+      </div>
+      <div class="glass-card">
+        <h3 style="margin-bottom:14px;">Quiz Scores</h3>
+        <div id="dashQuizScores" class="activity-list"></div>
+      </div>
+      <div class="glass-card">
+        <h3 style="margin-bottom:14px;">Bookmarked Topics</h3>
+        <div id="dashBookmarks" class="activity-list"></div>
+      </div>
+      <div class="glass-card">
+        <h3 style="margin-bottom:14px;">Recent Learning History</h3>
+        <div id="dashRecentActivity" class="activity-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="appFooter"></footer>
+
+  <script src="data/python.js"></script>
+  <script src="data/html.js"></script>
+  <script src="data/css.js"></script>
+  <script src="data/javascript.js"></script>
+  <script src="data/java.js"></script>
+  <script src="data/practice-data.js"></script>
+  <script src="data/quiz-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
